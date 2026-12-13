@@ -1,0 +1,22 @@
+{
+  "name": "Mes courses",
+  "short_name": "Mes courses",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff8f9",
+  "theme_color": "#bceff0",
+  "icons": [
+    {
+      "src": "iconaspesa-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "iconaspesa.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "fr"
+}
