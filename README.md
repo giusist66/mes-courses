@@ -8,7 +8,7 @@ Saisissez au moins deux lettres et choisissez un produit dans les suggestions. P
 
 ## Je fais mes courses
 
-Choisissez le magasin une seule fois et cochez les articles placés dans le panier. Cocher ne valide pas l’achat. Vous pouvez renseigner le prix, la marque, le format et le prix unitaire plus tard, à partir du ticket. Appuyez sur « Valider les achats » pour archiver uniquement les articles cochés du magasin actuel. Les autres restent dans la liste générale. Si vous changez de magasin, vous pouvez valider les achats, les mettre en attente, annuler les achats en cours ou rester dans le magasin actuel. Les articles en attente restent visibles mais ne peuvent pas être cochés ailleurs avant leur libération. Seuls les achats validés alimentent la comparaison des prix.
+Saisissez au moins deux lettres du nom du magasin (par exemple « Su » pour Super U), puis sélectionnez le magasin dans les suggestions. Vous pouvez également utiliser le menu déroulant. Choisissez le magasin une seule fois et cochez les articles placés dans le panier. Cocher ne valide pas l’achat. Vous pouvez renseigner le prix, la marque, le format et le prix unitaire plus tard, à partir du ticket. Appuyez sur « Valider les achats » pour archiver uniquement les articles cochés du magasin actuel. Les autres restent dans la liste générale. Si vous changez de magasin, vous pouvez valider les achats, les mettre en attente, annuler les achats en cours ou rester dans le magasin actuel. Les articles en attente restent visibles mais ne peuvent pas être cochés ailleurs avant leur libération. Seuls les achats validés alimentent la comparaison des prix.
 
 ## Comparaison des prix
 
@@ -16,11 +16,11 @@ Recherchez un produit pour consulter les derniers prix par magasin, marque et fo
 
 ## Mes dépenses
 
-Consultez les achats par jour, semaine, mois, année ou période personnalisée. Filtrez par magasin et type de magasin. Consultez les totaux globaux et par magasin. Vous pouvez modifier ou supprimer un achat. Les produits sans prix ne contribuent pas au total des produits.
+Consultez les achats par jour, semaine, mois, année ou période personnalisée. Filtrez par magasin et type de magasin. Pour trouver un magasin, saisissez au moins deux lettres de son nom et choisissez une suggestion, ou utilisez le menu déroulant. Consultez les totaux globaux et par magasin. Vous pouvez modifier ou supprimer un achat. Les produits sans prix ne contribuent pas au total des produits.
 
 ## Produits et magasins
 
-Recherchez, ajoutez, renommez ou supprimez les éléments non utilisés dans la liste ou l’historique. Vous pouvez indiquer un magasin habituel et distinguer les magasins en ligne.
+Recherchez, ajoutez, renommez ou supprimez les éléments non utilisés dans la liste ou l’historique. Vous pouvez indiquer un magasin habituel et distinguer les magasins en ligne. Pour choisir le magasin habituel lors de l’ajout d’un produit, saisissez au moins deux lettres ou utilisez le menu déroulant.
 
 ## Partager le PDF
 
